@@ -135,8 +135,8 @@ No Docker Desktop, no cloud account, no paid license.
 ### 1. Clone the repository
 
 ```powershell
-git clone https://github.com/Sunil994923/python-order-integration-platform.git
-cd python-order-integration-platform
+git clone https://github.com/Sunil994923/engineering-portfolio.git
+cd engineering-portfolio/projects/python-order-integration-platform
 ```
 
 ### 2. Create and activate a virtual environment
