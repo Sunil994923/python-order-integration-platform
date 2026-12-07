@@ -1,0 +1,54 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Local data and logs
+data/*.db
+data/*.db-*
+logs/*.log
+logs/*.jsonl
+
+# Environment / secrets
+.env
+.env.local
+*.pem
+*.key
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Kafka local runtime (if extracted into tools/)
+tools/
+kafka_data/
+kafka_logs/
+/tmp/
+*.tgz
+*.tar.gz
+
+# Test / temp
+.cache/
+tmp/
+temp/
