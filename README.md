@@ -1,5 +1,9 @@
 # Python-Based Order Integration Platform
 
+[![CI](https://github.com/Sunil994923/python-order-integration-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/Sunil994923/python-order-integration-platform/actions/workflows/ci.yml)
+
+> 🧩 **One order, end to end** · [order-integration-hub](https://github.com/Sunil994923/order-integration-hub) → [camel-integration-patterns](https://github.com/Sunil994923/camel-integration-patterns) → **python-order-integration-platform** → [mysql-snowflake-pipeline](https://github.com/Sunil994923/mysql-snowflake-pipeline) → [ai-code-review-agent](https://github.com/Sunil994923/ai-code-review-agent) · [all projects](https://github.com/Sunil994923)
+
 Personal **proof of concept (POC)** that demonstrates a lightweight, event-driven order integration flow using **Python**, **FastAPI**, **Apache Kafka**, and **SQLite**.
 
 This repository is designed for a **zero-cost local setup** on a Windows laptop. It uses only free and open-source technologies. It does **not** require Docker, Kubernetes, cloud platforms (AWS/Azure/GCP), paid APIs, or a separately hosted PostgreSQL server.
@@ -135,8 +139,8 @@ No Docker Desktop, no cloud account, no paid license.
 ### 1. Clone the repository
 
 ```powershell
-git clone https://github.com/Sunil994923/engineering-portfolio.git
-cd engineering-portfolio/projects/python-order-integration-platform
+git clone https://github.com/Sunil994923/python-order-integration-platform.git
+cd python-order-integration-platform
 ```
 
 ### 2. Create and activate a virtual environment
